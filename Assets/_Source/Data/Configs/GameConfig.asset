@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1835277cada0443f8aab5f65e03e16d0, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Infrastructure.Configs.GameConfig
+  _starterUnit: {fileID: 11400000, guid: f617152cdea804ad4ace71819e359beb, type: 2}
+  _unitTiers:
+  - {fileID: 11400000, guid: f617152cdea804ad4ace71819e359beb, type: 2}
+  - {fileID: 11400000, guid: ad266b9ce8946488d9ef600f76d0b4aa, type: 2}
+  _shopConfig: {fileID: 11400000, guid: b208328e6f7314c5da99101f5b3232d5, type: 2}
+  _waveConfig: {fileID: 11400000, guid: e822956c266ff4c138305c8843a0de47, type: 2}
+  _tutorialConfig: {fileID: 11400000, guid: 06ef5733a05bc4054af81f6f5a628498, type: 2}
+  _gridWidth: 5
+  _gridHeight: 4
